@@ -1,0 +1,43 @@
+body{
+    background-color: lightgrey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    color:black;
+    text-align: center;
+}
+p{
+    color:black;
+    text-align: center;
+}
+
+.form{
+     width: 350px;
+      padding: 20px;
+      border: 5px solid grey;
+      align-items: center;
+      box-shadow: 0 10px 15px 20px grey;
+      width: 20%;
+      border-radius: 5px;
+      padding: 30px;
+      margin: 50px auto;
+      background-color: lightgoldenrodyellow;
+}
+#inputbox1{
+    width: 100%;
+    margin-bottom: 10px;
+}
+#inputbox2{
+    width: 100%;
+    margin-bottom: 10px;
+}
+#button{
+    background-color: lightseagreen;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+#button:hover{
+
+    background-color: lightpink;
+}
